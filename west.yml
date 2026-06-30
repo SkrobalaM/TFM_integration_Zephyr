@@ -1,0 +1,12 @@
+manifest:
+    version: "0.13"
+
+    projects:
+      - name: nxp-zsdk
+        url: https://github.com/nxp-zephyr/nxp-zsdk.git
+        revision: main
+        import: true
+
+    self:
+      path: project
+

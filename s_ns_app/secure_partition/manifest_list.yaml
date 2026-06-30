@@ -1,0 +1,20 @@
+{
+  "description": "TF-M secure partition manifests",
+  "type": "manifest_list",
+  "version_major": 0,
+  "version_minor": 1,
+  "manifest_list": [
+    {
+      "description": "S/NS service partition",
+      "manifest": "tfm_s_ns_service.yaml",
+      "output_path": "secure_fw/partitions/s_ns_service",
+      "version_major": 0,
+      "version_minor": 1,
+      "linker_pattern": {
+        "library_list": [
+          "*tfm_*partition_s_ns_service*"
+        ]
+      }
+    }
+  ]
+}
